@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Tesseract / Poppler (optional local paths)
+*.exe
+*.dll
+
+# Google credentials
+*.json
+
+# Streamlit secrets (if you create one later)
+
